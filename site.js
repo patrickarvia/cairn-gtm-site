@@ -45,8 +45,3 @@ dealButtons.forEach((button) => {
     });
   });
 });
-
-// Move keyboard focus to the preview when someone opens it from the hero.
-document.querySelector('.hero-actions a[href="#evidence"]').addEventListener('click', () => {
-  document.getElementById('review-title').focus({ preventScroll: true });
-});
