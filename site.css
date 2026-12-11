@@ -132,6 +132,10 @@ button { font: inherit; }
 .product { display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(18px, 2.5vw, 28px); }
 .product-featured { background: var(--paper-blue); }
 .product p { margin: 12px 0 20px; }
+.product-featured > p { margin-bottom: 11px; }
+.crm-integrations { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; margin-bottom: 20px; color: var(--muted); font-size: .8rem; line-height: 1.45; }
+.crm-integrations strong { color: var(--ink); font-weight: 650; }
+.crm-separator { color: var(--muted); opacity: .65; }
 .product .button { margin-top: auto; }
 .walkthrough { margin-top: 12px; font-size: .875rem; }
 .development { display: flex; gap: 8px 18px; align-items: baseline; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 24px; padding-top: 18px; }
