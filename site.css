@@ -141,7 +141,7 @@ button { font: inherit; }
 .development { display: flex; gap: 8px 18px; align-items: baseline; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 24px; padding-top: 18px; }
 .development span { color: var(--blue); background: var(--paper-blue); padding: 3px 8px; border-radius: 4px; font-size: .85rem; }
 .development h3 { font-size: 1rem; letter-spacing: -.015em; }
-.development p { font-size: .94rem; }
+.development p { font-size: .94rem; flex-basis: 100%; }
 
 .model-panel, .advisory-panel { background: var(--paper-blue); border-radius: var(--radius); padding: clamp(22px, 4vw, 44px); }
 .model-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); padding-top: 22px; margin-top: 22px; gap: 22px; }
@@ -169,7 +169,10 @@ button { font: inherit; }
 .site-footer { flex-wrap: wrap; margin-top: clamp(44px, 6vw, 72px); padding: 22px 0; border-top: 1px solid var(--line); }
 .site-footer .wordmark { font-size: 18px; }
 .footer-meta { display: flex; flex: 1 0 100%; justify-content: space-between; align-items: baseline; gap: 12px; color: var(--muted); }
-.footer-meta > div { display: flex; gap: 18px; font-size: .83rem; }
+.footer-meta > div { display: flex; flex-wrap: wrap; gap: 10px 14px; font-size: .83rem; }
+.footer-meta > div a { display: inline-flex; align-items: center; gap: 5px; }
+.footer-social-icon { width: 14px; height: 14px; flex: 0 0 14px; display: block; }
+@media (max-width: 400px) { .footer-meta { flex-wrap: wrap; } }
 
 @media (max-width: 760px) {
   .site-header { flex-wrap: wrap; align-content: center; justify-content: space-between; gap: 8px 14px; padding-block: 12px; }
