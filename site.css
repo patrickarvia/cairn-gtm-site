@@ -135,6 +135,8 @@ button { font: inherit; }
 .product-featured > p { margin-bottom: 11px; }
 .crm-integrations { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; margin-bottom: 20px; color: var(--muted); font-size: .8rem; line-height: 1.45; }
 .crm-integrations strong { color: var(--ink); font-weight: 650; }
+.crm-brand { display: inline-flex; align-items: center; gap: 5px; }
+.crm-brand-icon { width: 17px; height: 17px; flex: 0 0 17px; display: block; }
 .crm-separator { color: var(--muted); opacity: .65; }
 .product .button { margin-top: auto; }
 .walkthrough { margin-top: 12px; font-size: .875rem; }
