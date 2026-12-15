@@ -133,11 +133,11 @@ button { font: inherit; }
 .product-featured { background: var(--paper-blue); }
 .product p { margin: 12px 0 20px; }
 .product-featured > p { margin-bottom: 11px; }
-.crm-integrations { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; margin-bottom: 20px; color: var(--muted); font-size: .8rem; line-height: 1.45; }
+.crm-integrations { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 20px; color: var(--muted); font-size: .8rem; line-height: 1.45; }
 .crm-integrations strong { color: var(--ink); font-weight: 650; }
-.crm-brand { display: inline-flex; align-items: center; gap: 5px; }
-.crm-brand-icon { width: 17px; height: 17px; flex: 0 0 17px; display: block; }
-.crm-separator { color: var(--muted); opacity: .65; }
+.crm-brand { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.crm-brand-icon { width: 16px; height: 16px; flex: 0 0 16px; display: block; }
+.crm-separator { width: 1px; height: 14px; background: var(--line); font-size: 0; }
 .product .button { margin-top: auto; }
 .walkthrough { margin-top: 12px; font-size: .875rem; }
 .development { display: flex; gap: 8px 18px; align-items: baseline; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 24px; padding-top: 18px; }
@@ -170,11 +170,12 @@ button { font: inherit; }
 
 .site-footer { flex-wrap: wrap; margin-top: clamp(44px, 6vw, 72px); padding: 22px 0; border-top: 1px solid var(--line); }
 .site-footer .wordmark { font-size: 18px; }
-.footer-meta { display: flex; flex: 1 0 100%; justify-content: space-between; align-items: baseline; gap: 12px; color: var(--muted); }
-.footer-meta > div { display: flex; flex-wrap: wrap; gap: 10px 14px; font-size: .83rem; }
-.footer-meta > div a { display: inline-flex; align-items: center; gap: 5px; }
-.footer-social-icon { width: 14px; height: 14px; flex: 0 0 14px; display: block; }
-@media (max-width: 400px) { .footer-meta { flex-wrap: wrap; } }
+.footer-meta { display: flex; flex: 1 0 100%; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted); }
+.footer-meta > div { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font-size: .83rem; }
+.footer-meta > div a { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; text-decoration: none; }
+.footer-meta > div a:hover { text-decoration: underline; }
+.footer-social-icon { width: 15px; height: 15px; flex: 0 0 15px; display: block; }
+@media (max-width: 480px) { .footer-meta { flex-direction: column; align-items: flex-start; gap: 10px; } }
 
 @media (max-width: 760px) {
   .site-header { flex-wrap: wrap; align-content: center; justify-content: space-between; gap: 8px 14px; padding-block: 12px; }
